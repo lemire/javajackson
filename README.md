@@ -1,4 +1,4 @@
-# Démo Jackson
+# Activité avec la librairie Jackson
 
 Jackson est une bibliothèque Java populaire et puissante pour le traitement des données JSON et XML. Elle permet de convertir facilement des objets Java en formats de données structurés et vice versa, facilitant ainsi l'échange de données dans les applications modernes. Cette librairie est largement utilisée dans l'écosystème Java pour sa performance, sa flexibilité et son support étendu des annotations et configurations personnalisées.
 
